@@ -18,7 +18,7 @@
 2. У терміналі виконайте:
 
 ```bash
-python task1.py
+python task.py
 ```
 ---
 
